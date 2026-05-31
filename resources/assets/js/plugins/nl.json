@@ -75,7 +75,7 @@
         "subject": "onderwerpen",
         "message": "Bericht",
         "test_mail_conf": "Test de e-mailconfiguratie",
-        "send_mail_successfully": "Mail is succesvol verzonden",
+        "send_mail_successfully": "Mail is succesvol verzonden"
     },
     "dashboard": {
         "select_year": "Selecteer jaar",
@@ -190,7 +190,7 @@
         "created_message": "Artikel succesvol aangemaakt",
         "updated_message": "Artikel succesvol bijgewerkt",
         "deleted_message": "Artikel succesvol verwijderd | Artikels succesvol verwijderd",
-        "taxes": "Belastingen",
+        "taxes": "Belastingen"
     },
     "estimates": {
         "title": "Offertes",
@@ -358,7 +358,7 @@
         "invalid_due_amount_message": "Het totale factuurbedrag kan niet lager zijn dan het totale betaalde bedrag voor deze factuur. Gelieve de factuur bij te werken of de bijhorende betalingen te verwijderen om verder te kunnen gaan.",
         "cloned_successfully": "Factuur succesvol gekloond",
         "clone_invoice": "Factuur klonen",
-        "confirm_clone": "Deze factuur wordt gekloond in een nieuwe factuur",
+        "confirm_clone": "Deze factuur wordt gekloond in een nieuwe factuur"
     },
     "credit_notes": {
         "title": "Creditnota's",
@@ -415,7 +415,7 @@
         "confirm_send_payment": "Deze betaling wordt via e-mail naar de klant gestuurd",
         "send_payment_successfully": "Betaling succesvol verzonden",
         "user_email_does_not_exist": "E-mailadres van gebruiker bestaat niet",
-        "something_went_wrong": "Er is iets fout gegaan",
+        "something_went_wrong": "Er is iets fout gegaan"
     },
     "expenses": {
         "title": "Uitgaven",
